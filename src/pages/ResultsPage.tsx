@@ -177,7 +177,7 @@ export function ResultsPage() {
         className="pb-safe mx-auto flex w-full max-w-lg flex-col"
       >
         {/* Back + route summary header */}
-        <div className="bg-background/80 pt-safe sticky top-0 z-50 flex items-center gap-3 border-b px-4 py-3 backdrop-blur-md">
+        <div className="bg-background pt-safe sticky top-0 z-50 flex items-center gap-3 border-b px-4 py-3">
           <Button
             variant="ghost"
             size="icon"
