@@ -8,9 +8,9 @@ export function Header() {
 
   return (
     <motion.header
-      initial={{ y: -64, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ type: 'spring', stiffness: 300, damping: 30 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.2 }}
       className="border-border bg-background pt-safe sticky top-0 z-50 border-b"
     >
       <div className="mx-auto flex h-12 max-w-5xl items-center justify-between px-4">
